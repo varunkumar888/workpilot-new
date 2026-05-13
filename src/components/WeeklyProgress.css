@@ -1,0 +1,33 @@
+.weekly-card {
+    background: linear-gradient(135deg,
+            #12162B,
+            #1B1F3D);
+
+    border-radius: 26px;
+
+    padding: 26px;
+
+    border: 1px solid rgba(255, 255, 255, 0.06);
+
+    color: white;
+
+    min-height: 220px;
+}
+
+.weekly-top {
+    display: flex;
+    justify-content: space-between;
+
+    margin-bottom: 140px;
+}
+
+.weekly-top p {
+    color: #A0A7C0;
+}
+
+.week-days {
+    display: flex;
+    justify-content: space-between;
+
+    color: #A0A7C0;
+}

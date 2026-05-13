@@ -1,0 +1,67 @@
+.focus-card {
+    width: 100%;
+
+    padding: 26px;
+
+    border-radius: 26px;
+
+    background: linear-gradient(135deg,
+            #12162B,
+            #1B1F3D);
+
+    border: 1px solid rgba(255, 255, 255, 0.06);
+
+    color: white;
+}
+
+.focus-subtitle {
+    color: #A0A7C0;
+
+    margin-top: 10px;
+    margin-bottom: 24px;
+}
+
+.focus-content {
+    display: flex;
+    align-items: center;
+
+    gap: 24px;
+}
+
+.focus-circle {
+    width: 110px;
+    height: 110px;
+
+    border-radius: 50%;
+
+    background: conic-gradient(#6E6BFF 0deg 260deg,
+            #2A2D4A 260deg 360deg);
+
+    position: relative;
+}
+
+.focus-circle::before {
+    content: "";
+
+    position: absolute;
+
+    width: 78px;
+    height: 78px;
+
+    border-radius: 50%;
+
+    background: #161A30;
+
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+}
+
+.focus-percent {
+    font-size: 40px;
+}
+
+.focus-time {
+    color: #A0A7C0;
+}

@@ -1,0 +1,70 @@
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.search-box {
+    width: 580px;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 18px;
+
+    border-radius: 18px;
+
+    background: #12162B;
+
+    border: 1px solid rgba(255, 255, 255, 0.06);
+
+    color: #9ea3b0;
+}
+
+.search-box input {
+    flex: 1;
+
+    background: transparent;
+    border: none;
+    outline: none;
+
+    color: white;
+
+    font-size: 16px;
+}
+
+.nav-right {
+    display: flex;
+    gap: 14px;
+}
+
+.task-btn {
+    padding: 16px 24px;
+
+    border: none;
+    border-radius: 18px;
+
+    background: #6E6BFF;
+
+    color: white;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+.bell-btn {
+    width: 56px;
+    height: 56px;
+
+    border: none;
+    border-radius: 18px;
+
+    background: #12162B;
+
+    color: #FFC857;
+
+    cursor: pointer;
+}

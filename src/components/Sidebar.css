@@ -1,0 +1,90 @@
+.sidebar {
+    width: 310px;
+    min-height: 100vh;
+    flex-shrink: 0;
+    padding: 30px 20px;
+
+    background: linear-gradient(180deg,
+            #0B1024,
+            #050816);
+
+    border-right: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    margin-bottom: 50px;
+}
+
+.logo-box {
+    width: 42px;
+    height: 42px;
+
+    border-radius: 14px;
+
+    background: #6E6BFF;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+    font-weight: bold;
+}
+
+.logo h2 {
+    color: white;
+    font-size: 18px;
+}
+
+.logo p {
+    color: #9ea3b0;
+    font-size: 14px;
+}
+
+.workspace {
+    color: #6f7285;
+    font-size: 14px;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 18px;
+}
+
+.menu {
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    gap: 16px;
+
+    padding: 18px;
+
+    border: none;
+    border-radius: 18px;
+
+    background: transparent;
+
+    color: #9ea3b0;
+
+    font-size: 16px;
+
+    margin-bottom: 12px;
+
+    cursor: pointer;
+}
+
+.menu.active {
+    background: rgba(108, 99, 255, 0.18);
+
+    border: 1px solid rgba(108, 99, 255, 0.5);
+
+    color: white;
+}
+
+.menu {
+    text-decoration: none;
+}
